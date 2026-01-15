@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Ajouter PDF - Admin</title>
+  <style>
+    body { font-family: Arial; margin: 50px; background: #f4f6fb; }
+    h1 { color: #0d6efd; }
+    form { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 5px 20px rgba(0,0,0,0.1); }
+    input[type="file"] { margin-bottom: 20px; }
+    input[type="submit"] { background: #0d6efd; color: white; padding: 10px 20px; border: none; border-radius: 8px; cursor: pointer; }
+    input[type="submit"]:hover { background: #074dcf; }
+  </style>
+</head>
+<body>
+
+<h1>Ajouter un PDF (Admin seulement)</h1>
+
+<form action="upload.php" method="post" enctype="multipart/form-data">
+  <label for="pdfFile">Choisir un fichier PDF :</label><br>
+  <input type="file" name="pdfFile" id="pdfFile" accept=".pdf" required><br>
+  <input type="submit" value="Ajouter le PDF">
+</form>
+
+</body>
+</html>
